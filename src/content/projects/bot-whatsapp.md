@@ -1,6 +1,6 @@
 ---
 title: "Bot Encuestas para WhatsApp"
-desc: "Sistema de encuestas masivas para WhatsApp"
+desc: "Sistema de encuestas automáticas masivas para WhatsApp"
 framework: "flask"
 lenguage: "Python"
 styled: "css"
